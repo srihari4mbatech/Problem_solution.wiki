@@ -1,1 +1,1 @@
-[Home](http://www.google.com)
+[Home](https://github.com/srihari4mbatech/Problem_solution/wiki)
