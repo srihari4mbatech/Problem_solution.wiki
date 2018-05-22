@@ -1,1 +1,1 @@
-_For queries reach me srihari.mba@gmail.com_
+_For queries reach me srihari.mba@gmail.com or tweet @sriharimba_
