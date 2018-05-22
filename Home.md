@@ -26,8 +26,8 @@ Planning to implement cloud based methodology using Google/Watson Cloud based NL
 
 
 **Limitations:**
-1. GCP needs at least 20 words for classifying the document.
-2. Watson needs at least 100 words to classify the document.
+1. GCP needs at least 20 words for classifying the document; custom labels is not supported. Still we can build classifier ([example:](https://github.com/GoogleCloudPlatform/MiniCat))
+2. Watson needs at least 5 words to classify the document and train data should not be more than 20,000 rows.And maximum length of text value of a row should not be more than 1024 characters.
 
 ### Business Problem2: 
 Build a chatbot for making outbound calls to costumer. And get the details about loan requirement and more information, and take a decision whether loan is suggestible or not.
