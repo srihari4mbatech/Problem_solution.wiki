@@ -13,6 +13,7 @@ Categorisation of emails based on their content to tasks.
 **Methodology:**
 Planning to implement cloud based methodology using Google/Watson Cloud based NLP classifier models.
 
+![concept diagram](https://github.com/srihari4mbatech/Problem_solution/blob/master/EMAIL%20classification%20Model.jpg)
 
 **Life Cycle of Project:**
 1. Data Extraction from train dataset of emails
@@ -22,6 +23,8 @@ Planning to implement cloud based methodology using Google/Watson Cloud based NL
 5. Train and test model using GCP ML NLP classifiers/ Watson ML NLP classifier
 6. Build Flask micro web service to access the built model
 7. Access Rest API to get category of email by providing content of email to the model.
+
+
 
 **Limitations:**
 1. GCP needs at least 20 words for classifying the document.
