@@ -10,7 +10,7 @@ Categorisation of emails based on their content to tasks.
 2. Webserver with IIS/Apache (cloud based or local)
 3. Python 3.5 and latest with Google cloud/Watson, Flask, Pandas, Numpy, Scikit-learn and re(regex library).
 
-** Methodology**:
+** Methodology** :
 1. 
 
 ### Business Problem2: 
