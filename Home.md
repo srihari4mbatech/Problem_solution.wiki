@@ -1,5 +1,7 @@
 Two problems
 
+What is core concept of business?
+
 ### Business Problem1: 
 Categorisation of emails based on their content to tasks. 
 
