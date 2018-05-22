@@ -11,6 +11,7 @@ Categorisation of emails based on their content to tasks.
 3. Python 3.5 and latest with Google cloud/Watson, Flask, Pandas, Numpy, Scikit-learn and re(regex library).
 
 ** Methodology** :
+
 1. 
 
 ### Business Problem2: 
