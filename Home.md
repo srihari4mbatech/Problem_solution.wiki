@@ -19,7 +19,7 @@ Planning to implement cloud based methodology using Google/Watson Cloud based NL
 1. Data Extraction from train dataset of emails
 2. Data Cleaning of train data set of emails
 3. Loading the data cloud api
-4. Do descriptive analysis (frequency distribution of high frequency words, frequency of labels,maximum length of emails)
+4. Do descriptive analysis (frequency distribution of high frequency words, frequency of labels,maximum length of emails, Entity analysis)
 5. Train and test model using Spacy ML NLP classifiers/ Watson ML NLP classifier
 6. Build Flask micro web service to access the built model
 7. Access Rest API to get category of email by providing content of email to the model.
