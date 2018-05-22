@@ -11,12 +11,22 @@ Categorisation of emails based on their content to tasks.
 3. Python 3.5 and latest with Google cloud/Watson, Flask, Pandas, Numpy, Scikit-learn and re(regex library).
 
 **Methodology:**
+Planning to implement cloud based methodology using Google/Watson Cloud based NLP classifier models.
 
-1. 
 
 **Life Cycle of Project:**
 
-1. 
+1. Data Extraction from train dataset of emails
+2. Data Cleaning of train data set of emails
+3. Loading the data cloud api
+4. Do descriptive analysis (frequency distribution of high frequency words, frequency of labels,maximum length of emails)
+5. Train and test model using GCP ML NLP classifiers/ Watson ML NLP classifier
+6. Build Flask micro web service to access the built model
+7.  
+
+**Limitations:**
+1. GCP needs at least 20 words for classifying the document
+2. Watson needs at least 100 words to classify the document.
 
 ### Business Problem2: 
 Build a chatbot for making outbound calls to costumer. And get the details about loan requirement and more information, and take a decision whether loan is suggestible or not.
