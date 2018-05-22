@@ -14,5 +14,9 @@ Categorisation of emails based on their content to tasks.
 
 1. 
 
+**Life Cycle of Project:**
+
+1. 
+
 ### Business Problem2: 
 Build a chatbot for making outbound calls to costumer. And get the details about loan requirement and more information, and take a decision whether loan is suggestible or not.
