@@ -32,3 +32,6 @@ Planning to implement cloud based methodology using Google/Watson Cloud based NL
 
 ### Business Problem2: 
 Build a chatbot for making outbound calls to costumer. And get the details about loan requirement and more information, and take a decision whether loan is suggestible or not.
+
+
+[Helpful Link](https://www.altexsoft.com/blog/datascience/comparing-machine-learning-as-a-service-amazon-microsoft-azure-google-cloud-ai/)
